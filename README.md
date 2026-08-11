@@ -14,7 +14,7 @@ Fachinformatiker für Anwendungsentwicklung aus Fulda. Ich baue Webanwendungen m
 
 ### Womit ich arbeite
 
-| | |
+| Bereich | Technologien |
 |---|---|
 | Backend | C#, ASP.NET Core (MVC, Razor Pages), EF Core, DevExpress XPO |
 | Web | JavaScript, jQuery, Bootstrap, PHP, WordPress |
